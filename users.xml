@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<users>
+  <user>
+    <username>admin</username>
+    <password>1234</password> <!-- Plaintext for simplicity -->
+  </user>
+  <user>
+    <username>mamun</username>
+    <password>abcd</password>
+  </user>
+</users>
